@@ -3,7 +3,7 @@ A C programming project that performs Matrix Addition, Matrix Multiplication, an
 # Matrix Operations in C
 
 ## About the Project
-This project is developed as part of the **CodeAlpha C Programming Internship – Task 2**.
+This project is developed as part of the **CodeAlpha C Programming Internship – Task 1**.
 
 It is a menu-based C program that performs basic matrix operations using 2D arrays and user-defined functions.
 
@@ -27,19 +27,19 @@ It is a menu-based C program that performs basic matrix operations using 2D arra
 3. Compile the C file:
 
 ```bash
-gcc task2.c -o task2
+gcc task1.c -o task1
 ```
 
 4. Run the program:
 
 ```bash
-./task2
+./task1
 ```
 
 On Windows, use:
 
 ```bash
-.\task2.exe
+.\task1.exe
 ```
 
 ## Learning Outcomes
